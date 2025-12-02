@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@plugin "@tailwindcss/typography";
+/* Variáveis de tema (opcional, mas recomendado) */
+@theme {
+  --color-primary: #2563eb;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Seus estilos globais */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-slate-950);
+  color: var(--color-slate-50);
+}
